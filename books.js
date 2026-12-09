@@ -1,7 +1,7 @@
 /* made by tools/update_books.py — don't edit by hand */
 window.GOODREADS = {
  "profile": "https://www.goodreads.com/user/show/15679137-diogo-moreira",
- "updated": "2026-12-02",
+ "updated": "2026-12-09",
  "counts": {
   "reading": 3,
   "read": 141,
@@ -600,7 +600,7 @@ window.GOODREADS = {
   },
   {
    "title": "Antídoto",
-   "author": "",
+   "author": "José Luís Peixoto",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1261513619l/3265350._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/3265350"
   },
@@ -660,19 +660,19 @@ window.GOODREADS = {
   },
   {
    "title": "Lolita",
-   "author": "",
+   "author": "Vladimir Nabokov",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1326898408l/13417033._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/13417033"
   },
   {
    "title": "A Morte de Ivan Ilitch",
-   "author": "",
+   "author": "Leo Tolstoy",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1308401733l/6613712._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/6613712"
   },
   {
    "title": "As Intermitências da Morte",
-   "author": "",
+   "author": "José Saramago",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1403869642l/22594695._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/22594695"
   },
@@ -908,13 +908,13 @@ window.GOODREADS = {
   },
   {
    "title": "As Intermitências da Morte",
-   "author": "",
+   "author": "José Saramago",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1403869642l/22594695._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/22594695"
   },
   {
    "title": "A Morte de Ivan Ilitch",
-   "author": "",
+   "author": "Leo Tolstoy",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1308401733l/6613712._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/6613712"
   },
