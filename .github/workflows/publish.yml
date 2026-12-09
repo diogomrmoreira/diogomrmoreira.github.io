@@ -1,0 +1,48 @@
+# Publishes the site on GitHub Pages, and once a day refreshes the
+# Books section from Goodreads (tools/update_books.py) before publishing.
+name: Update books and publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * *"   # every day, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch Goodreads shelves
+        run: python3 tools/update_books.py || echo "Goodreads didn't answer; keeping the current list"
+        timeout-minutes: 25
+      - name: Save the new list
+        run: |
+          if ! git diff --quiet books.js; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update books from Goodreads" books.js
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

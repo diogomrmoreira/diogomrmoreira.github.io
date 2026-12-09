@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diogo Moreira · what's been on my mind lately</title>
+  <meta name="description" content="Diogo Moreira — communication specialist. Writing, performance, comms portfolio and books.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,500&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,900,100,1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body data-view="home">
+
+  <!-- moving "trains of thought" in the background -->
+  <canvas class="lines" aria-hidden="true"></canvas>
+
+  <!-- false-colour filter used on image hover -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="falsecolor" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values=".3 .59 .11 0 0  .3 .59 .11 0 0  .3 .59 .11 0 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0.30 0.42 0.95 0.20 0.55"/>
+        <feFuncG type="table" tableValues="0.05 0.20 0.15 0.72 0.95"/>
+        <feFuncB type="table" tableValues="0.55 0.95 0.85 0.60 0.35"/>
+      </feComponentTransfer>
+    </filter>
+  </svg>
+
+  <header class="top">
+    <a class="top-name" href="#/">Diogo Moreira</a>
+    <a class="top-back" href="#/">‹ back</a>
+  </header>
+
+  <!-- objects (draggable) -->
+  <div class="objects">
+    <img class="obj obj-wanderer" style="--r:-5deg" src="img/wanderer.jpg" alt="" draggable="false">
+    <img class="obj obj-vinyl" style="--r:4deg" src="img/vinyl.png" alt="" draggable="false">
+    <img class="obj obj-still" style="--r:-3deg" src="img/still.png" alt="" draggable="false">
+    <img class="obj obj-bottle" style="--r:9deg" src="img/bottle.png" alt="" draggable="false">
+  </div>
+
+  <main class="stage">
+    <h1 class="title">what’s been on <span class="nowrap"><span class="d crazy">my mind</span> lately</span></h1>
+
+    <div class="head-wrap">
+      <a href="#/explore" class="me" aria-label="Open the site">
+        <img class="me-a" src="img/me1.png" alt="Diogo Moreira">
+        <img class="me-b" src="img/me3.png" alt="" aria-hidden="true">
+      </a>
+      <span class="cue" aria-hidden="true">
+        try me
+        <svg viewBox="0 0 90 60"><path d="M84 8C62 2 40 8 28 22S14 48 18 54M30 46l-11 9-6-11"/></svg>
+      </span>
+    </div>
+
+    <nav class="thoughts" aria-label="Sections"></nav>
+
+    <section class="intro">
+      <p>Hi, you can call me Diogo! I’m a Communication Specialist by trade, working across social media, copywriting and brand management. I’m drawn to creative and scientific projects that make a meaningful contribution to society.</p>
+      <p>This website is an invitation to get to know me, explore some of the things I’ve been working on and discover what’s been on my mind lately.</p>
+      <p>I’m naturally curious. I like to pay attention, observe the world around me and explore the stories, ideas and perspectives that shape it. I’m particularly keen on politics, philosophy, cinema, theatre and music.</p>
+      <p class="sign"><span class="socials"></span><a class="mail"></a></p>
+    </section>
+
+    <p class="hint">click anywhere to go back</p>
+  </main>
+
+  <!-- section pages -->
+  <div class="panel" role="dialog" aria-modal="true" hidden>
+    <div class="panel-scroll">
+      <div class="panel-bar">
+        <a href="#/explore" class="panel-back">‹ all sections</a>
+        <span class="panel-hint">click outside to go back</span>
+        <a href="#/explore" class="panel-close" aria-label="Close">×</a>
+      </div>
+      <article class="panel-body"></article>
+      <nav class="panel-foot"></nav>
+    </div>
+  </div>
+
+  <script src="content.js?v=7"></script>
+  <script src="img/sizes.js"></script>
+  <script src="books.js?v=7"></script>
+  <script src="app.js?v=7"></script>
+</body>
+</html>
