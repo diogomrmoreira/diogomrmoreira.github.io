@@ -1,10 +1,10 @@
 /* made by tools/update_books.py — don't edit by hand */
 window.GOODREADS = {
  "profile": "https://www.goodreads.com/user/show/15679137-diogo-moreira",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "counts": {
-  "reading": 3,
-  "read": 141,
+  "reading": 2,
+  "read": 142,
   "favorites": 12
  },
  "reading": [
@@ -15,12 +15,6 @@ window.GOODREADS = {
    "url": "https://www.goodreads.com/book/show/199635125-rejection"
   },
   {
-   "title": "Ilíada",
-   "author": "Homer",
-   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1555188795l/45037084._SY475_.jpg",
-   "url": "https://www.goodreads.com/book/show/45037084-il-ada"
-  },
-  {
    "title": "Por dentro do Chega: A face oculta da extrema-direita em Portugal",
    "author": "Miguel Carvalho",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757426531l/241411665._SY475_.jpg",
@@ -28,6 +22,12 @@ window.GOODREADS = {
   }
  ],
  "read": [
+  {
+   "title": "Ilíada",
+   "author": "Homer",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1555188795l/45037084._SY475_.jpg",
+   "url": "https://www.goodreads.com/book/show/45037084"
+  },
   {
    "title": "Só os cães são livres de mijar: A história dos sanitários públicos de Lisboa",
    "author": "Infraestrutura Pública",
