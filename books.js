@@ -1,19 +1,13 @@
 /* made by tools/update_books.py — don't edit by hand */
 window.GOODREADS = {
  "profile": "https://www.goodreads.com/user/show/15679137-diogo-moreira",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "counts": {
-  "reading": 2,
-  "read": 142,
+  "reading": 1,
+  "read": 143,
   "favorites": 12
  },
  "reading": [
-  {
-   "title": "Rejection",
-   "author": "Tony Tulathimutte",
-   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757697215l/199635125._SY475_.jpg",
-   "url": "https://www.goodreads.com/book/show/199635125-rejection"
-  },
   {
    "title": "Por dentro do Chega: A face oculta da extrema-direita em Portugal",
    "author": "Miguel Carvalho",
@@ -22,6 +16,12 @@ window.GOODREADS = {
   }
  ],
  "read": [
+  {
+   "title": "Rejection",
+   "author": "Tony Tulathimutte",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757697215l/199635125._SY475_.jpg",
+   "url": "https://www.goodreads.com/book/show/199635125"
+  },
   {
    "title": "Ilíada",
    "author": "Homer",
@@ -65,16 +65,16 @@ window.GOODREADS = {
    "url": "https://www.goodreads.com/book/show/223396995"
   },
   {
-   "title": "O Acontecimento",
-   "author": "Annie Ernaux",
-   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1662853589l/62355047._SY475_.jpg",
-   "url": "https://www.goodreads.com/book/show/62355047"
-  },
-  {
    "title": "We Should All Be Feminists",
    "author": "Chimamanda Ngozi Adichie",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1430821222l/22738563._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/22738563"
+  },
+  {
+   "title": "O Acontecimento",
+   "author": "Annie Ernaux",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1662853589l/62355047._SY475_.jpg",
+   "url": "https://www.goodreads.com/book/show/62355047"
   },
   {
    "title": "A Amiga Genial",
@@ -606,19 +606,19 @@ window.GOODREADS = {
   },
   {
    "title": "Os Filhos da Droga",
-   "author": "",
+   "author": "Christiane V. Felscherinow",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1308835824l/11812957._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/11812957"
   },
   {
    "title": "Auto da Barca do Inferno",
-   "author": "",
+   "author": "Gil Vicente",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1233688552l/4992047._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/4992047"
   },
   {
    "title": "Maze Runner - Correr ou Morrer (Maze Runner, #1)",
-   "author": "",
+   "author": "James Dashner",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1341589350l/15739012._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/15739012"
   },
@@ -630,31 +630,31 @@ window.GOODREADS = {
   },
   {
    "title": "A Rapariga Que Roubava Livros",
-   "author": "",
+   "author": "Markus Zusak",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1393768333l/6333218._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/6333218"
   },
   {
    "title": "The Perks of Being a Wallflower",
-   "author": "",
+   "author": "Stephen Chbosky",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1650033115l/22628._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/22628"
   },
   {
    "title": "A Revolta (Os Jogos da Fome, #3)",
-   "author": "",
+   "author": "Suzanne Collins",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320781103l/12943330._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/12943330"
   },
   {
    "title": "A Lua de Joana",
-   "author": "",
+   "author": "Maria Teresa Maia Gonzalez",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1497129145l/1830571._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/1830571"
   },
   {
    "title": "The Boy in the Striped Pajamas",
-   "author": "",
+   "author": "John Boyne",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1366228171l/39999._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/39999"
   },
@@ -938,7 +938,7 @@ window.GOODREADS = {
   },
   {
    "title": "The Perks of Being a Wallflower",
-   "author": "",
+   "author": "Stephen Chbosky",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1650033115l/22628._SY475_.jpg",
    "url": "https://www.goodreads.com/book/show/22628"
   }
