@@ -1,10 +1,10 @@
 /* made by tools/update_books.py — don't edit by hand */
 window.GOODREADS = {
  "profile": "https://www.goodreads.com/user/show/15679137-diogo-moreira",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "counts": {
   "reading": 1,
-  "read": 143,
+  "read": 144,
   "favorites": 12
  },
  "reading": [
@@ -16,6 +16,12 @@ window.GOODREADS = {
   }
  ],
  "read": [
+  {
+   "title": "As Suplicantes",
+   "author": "Aeschylus",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1478821304l/32940615._SY475_.jpg",
+   "url": "https://www.goodreads.com/book/show/32940615"
+  },
   {
    "title": "Rejection",
    "author": "Tony Tulathimutte",
