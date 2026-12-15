@@ -1,7 +1,7 @@
 /* made by tools/update_books.py — don't edit by hand */
 window.GOODREADS = {
  "profile": "https://www.goodreads.com/user/show/15679137-diogo-moreira",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "counts": {
   "reading": 1,
   "read": 144,
@@ -12,7 +12,7 @@ window.GOODREADS = {
    "title": "Por dentro do Chega: A face oculta da extrema-direita em Portugal",
    "author": "Miguel Carvalho",
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757426531l/241411665._SY475_.jpg",
-   "url": "https://www.goodreads.com/book/show/241411665-por-dentro-do-chega"
+   "url": "https://www.goodreads.com/book/show/241411665"
   }
  ],
  "read": [
