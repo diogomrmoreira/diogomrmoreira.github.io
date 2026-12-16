@@ -1,7 +1,7 @@
 /* made by tools/update_books.py — don't edit by hand */
 window.GOODREADS = {
  "profile": "https://www.goodreads.com/user/show/15679137-diogo-moreira",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "counts": {
   "reading": 1,
   "read": 144,
