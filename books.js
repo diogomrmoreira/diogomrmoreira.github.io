@@ -1,13 +1,19 @@
 /* made by tools/update_books.py — don't edit by hand */
 window.GOODREADS = {
  "profile": "https://www.goodreads.com/user/show/15679137-diogo-moreira",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "counts": {
   "reading": 1,
   "read": 144,
   "favorites": 12
  },
  "reading": [
+  {
+   "title": "Strangers at Our Door",
+   "author": "Zygmunt Bauman",
+   "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1467583679l/29277162._SY475_.jpg",
+   "url": "https://www.goodreads.com/book/show/29277162"
+  },
   {
    "title": "Por dentro do Chega: A face oculta da extrema-direita em Portugal",
    "author": "Miguel Carvalho",
